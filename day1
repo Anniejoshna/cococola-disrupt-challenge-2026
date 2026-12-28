@@ -1,0 +1,14 @@
+# Python Basics - Day 1
+
+name = "Annie"
+age = 20
+
+print("Name:", name)
+print("Age:", age)
+
+a = 10
+b = 20
+
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
